@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DISE 2027</title>
+  <meta name="description" content="Second International Workshop on Data Intensive Software Engineering (DISE), co-located with ACM FSE 2027.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      margin-bottom: 50px;
+    }
+    .hero {
+      background-color: #f8f9fa;
+      padding: 2rem 0;
+      text-align: center;
+    }
+    .hero h1 {
+      margin-bottom: 0.5rem;
+    }
+    .section-title {
+      margin-top: 3rem;
+      margin-bottom: 1.5rem;
+      text-align: center;
+      font-weight: 700;
+    }
+    .profile-img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      margin: 0 auto;
+    }
+    .profile-initials {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+      background-color: #0d6efd;
+      color: #fff;
+      font-size: 3rem;
+      font-weight: 700;
+    }
+    .speaker-card {
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+    .stat {
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: #0d6efd;
+      line-height: 1.1;
+    }
+    footer {
+      position: relative;
+      bottom: 0;
+      width: 100%;
+      padding: 2rem 0;
+      text-align: center;
+      background-color: #f8f9fa;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">DISE 2027</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarNav" aria-controls="navbarNav"
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#overview">Overview</a></li>
+          <li class="nav-item"><a class="nav-link" href="#topics">Topics</a></li>
+          <li class="nav-item"><a class="nav-link" href="#call-for-papers">Call for Papers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#format">Program</a></li>
+          <li class="nav-item"><a class="nav-link" href="#working-groups">Breakout Themes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#organizers">Organizers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pc">Program Committee</a></li>
+          <li class="nav-item"><a class="nav-link" href="#previous">DISE 2026</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container">
+      <p class="text-uppercase text-muted mb-2" style="letter-spacing: .08em;">ACM FSE 2027 Workshop &middot; Shenzhen, China &middot; July 12&ndash;16, 2027</p>
+      <h1 class="display-5 fw-bold">Second International Workshop on Data Intensive Software Engineering (DISE 2027)</h1>
+      <p class="lead">
+        <em>July 11 or July 17, 2027 (day to be assigned by FSE)</em>
+      </p>
+      <p class="lead">
+        A one-day gathering for researchers and practitioners shaping trustworthy, AI-enabled, data-intensive software engineering.
+      </p>
+      <a class="btn btn-primary mt-2" href="#call-for-papers">Call for Participation</a>
+      <div class="mt-4">
+        <p class="fw-semibold mb-2">Important Dates (AoE, UTC-12h)</p>
+        <ul class="list-unstyled mb-0">
+          <li><strong>Paper Submission Deadline:</strong> February 11, 2027</li>
+          <li><strong>Paper Notification:</strong> March 18, 2027</li>
+          <li><strong>Camera-Ready Deadline:</strong> April 1, 2027</li>
+          <li><strong>Workshop Date:</strong> July 11 or July 17, 2027 (to be confirmed)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section class="container mt-5" id="overview">
+    <h2 class="section-title">Workshop Overview</h2>
+
+    <div class="card shadow-sm">
+      <div class="card-header bg-primary text-white">
+        <h3 class="h5 fw-bold mb-0">Workshop Overview</h3>
+      </div>
+      <div class="card-body p-4">
+        <p>
+          Modern software systems are increasingly data-intensive. They process large datasets and generate logs, traces, and
+          telemetry for testing, debugging, monitoring, and AI training. Agentic AI adds a new dimension: agents interpret this
+          operational data, invoke tools, and act on software systems, while producing records of tool calls, observations, and
+          interactions. Data-intensive infrastructure therefore supports both the operation of agents and the evidence needed to
+          understand and evaluate their behavior.
+        </p>
+        <p>
+          <strong>Trustworthy agentic software engineering depends on trustworthy data-intensive systems.</strong> Engineering these
+          systems requires methods that jointly reason about data, software behavior, and agent actions. This creates two complementary
+          research directions: using agents to test, diagnose, and improve data-intensive software, and engineering the pipelines,
+          telemetry, and evaluation infrastructure that make agentic systems observable, reproducible, and reliable. For example, an
+          agent investigating a production failure must connect logs and traces to system context, justify a proposed intervention,
+          and use subsequent observations to assess whether it worked.
+        </p>
+        <h3 class="mt-4">Key Challenges</h3>
+        <ul>
+          <li><strong>Data-dependent uncertainty.</strong> Incomplete telemetry and variable agent actions complicate diagnosis and reproduction.</li>
+          <li><strong>Massive scale.</strong> Analysis must span production workloads and potentially long sequences of tool interactions.</li>
+          <li><strong>Stringent latency requirements.</strong> Useful feedback must arrive in time to guide an agent's next action.</li>
+          <li><strong>Robustness under evolving conditions.</strong> Changing data, models, and infrastructure can invalidate earlier assumptions.</li>
+        </ul>
+        <h3 class="mt-4">Workshop Goals</h3>
+        <ul>
+          <li>Strengthen the research community around data-intensive and agentic software engineering.</li>
+          <li>Identify shared evaluation needs, including benchmarks, bug corpora, and test oracles for data pipelines and agent telemetry.</li>
+          <li>Curate industry-scale synthetic datasets and benchmarks, since sensitive logs, workloads, queries, and bugs are rarely available for public evaluation.</li>
+          <li>Develop a collaborative research agenda and a community report.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section class="container mt-5" id="topics">
+    <h2 class="section-title">Topics of Interest</h2>
+    <div class="card shadow-sm">
+      <div class="card-header bg-primary text-white">
+        <h3 class="h5 fw-bold mb-0">Topics of Interest</h3>
+      </div>
+      <div class="card-body p-4">
+        <p>We invite contributions on fundamental ideas, practical solutions, and cross-domain innovations, including but not limited to:</p>
+        <ul>
+          <li>Data-intensive software testing, debugging, runtime monitoring, and log analytics</li>
+          <li>Semantics lifting from systems-generated data and modelling behavior through data&ndash;system coordination</li>
+          <li>AI, ML, and agentic approaches for analysing operational data</li>
+          <li>Data pipelines for AI training and inference</li>
+          <li>Testing, debugging, and evaluating AI agents through their tool calls, traces, and interaction records</li>
+          <li>Algorithms for performance-critical systems, including security, privacy, reliability, and scalability</li>
+          <li>Realistic benchmarks, bug corpora, and oracles for data-intensive systems and agent telemetry</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call for Papers -->
+  <section class="container mt-5" id="call-for-papers">
+    <h2 class="section-title">Call for Papers</h2>
+
+    <div class="card p-4 shadow-sm">
+      <p>We welcome multiple submission types that reflect the maturity and goals of your contribution:</p>
+
+      <div class="row mt-3">
+        <div class="col-md-6 col-lg-3 mb-3">
+          <div class="card h-100 shadow-sm">
+            <div class="card-header bg-primary text-white">
+              <h3 class="h6 fw-bold mb-0">Position Statements</h3>
+            </div>
+            <div class="card-body">
+              <p class="mb-0">1&ndash;2 pages, including references. Early ideas, industrial perspectives, and contributions to the community discussion. Non-archival.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-3">
+          <div class="card h-100 shadow-sm">
+            <div class="card-header bg-primary text-white">
+              <h3 class="h6 fw-bold mb-0">Extended Abstracts</h3>
+            </div>
+            <div class="card-body">
+              <p class="mb-0">Up to 5 pages, including references. Emerging research, experience reports, visions, and tool demonstrations. Archival.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-3">
+          <div class="card h-100 shadow-sm">
+            <div class="card-header bg-primary text-white">
+              <h3 class="h6 fw-bold mb-0">Long Papers</h3>
+            </div>
+            <div class="card-body">
+              <p class="mb-0">6&ndash;10 pages, including references. Developing approaches, frameworks, or evaluations that would benefit from discussion. Archival.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-3">
+          <div class="card h-100 shadow-sm">
+            <div class="card-header bg-primary text-white">
+              <h3 class="h6 fw-bold mb-0">arXiv Presentations</h3>
+            </div>
+            <div class="card-body">
+              <p class="mb-0">Recent preprints presented for discussion without republication in the proceedings. Non-archival.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-4">
+        <p class="fw-semibold mb-2">Important Dates (AoE, UTC-12h)</p>
+        <ul class="list-unstyled mb-0">
+          <li><strong>Paper Submission Deadline:</strong> February 11, 2027</li>
+          <li><strong>Paper Notification:</strong> March 18, 2027</li>
+          <li><strong>Camera-Ready Deadline:</strong> April 1, 2027</li>
+        </ul>
+      </div>
+
+      <p class="mt-3">
+        <strong>Submission notes:</strong>
+        Submissions must follow the ACM FSE 2027 format and will be submitted via <a href="https://dise2027.hotcrp.com">HotCRP</a>. Archival papers and
+        position statements undergo double-blind review. arXiv presentations receive a suitability review, and author identities may
+        be visible. Each submission receives at least three reviews. Archival submissions must be original and not concurrently
+        submitted elsewhere; a preprint alone does not count as an archival publication. At least one author of each accepted
+        contribution must register and present in person.
+      </p>
+      <p>
+        Accepted extended abstracts and long papers will appear in the FSE 2027 workshop proceedings in the ACM Digital Library.
+        Extended abstracts are free of ACM article processing charges under the FSE 2027 guidance; other ACM Open/APC rules may
+        apply to long papers. Position statements and arXiv presentations will be listed on this website with author consent.
+      </p>
+      <p>
+        <strong>Eligibility:</strong> In accordance with FSE 2027 requirements and the
+        <a href="https://www2.sigsoft.org/policies/pcpolicy">ACM SIGSOFT Policy on Program Committees</a>, DISE 2027 organizers and
+        their directly supervised students, postdocs, and employees may not submit to this workshop. This applies to all
+        submission categories, including non-archival contributions.
+      </p>
+      <p>
+        <strong>ACM policies:</strong> By submitting your article to an ACM Publication, you are hereby acknowledging that you and
+        your co-authors are subject to all
+        <a href="https://www.acm.org/publications/policies">ACM Publications Policies</a>, including ACM's
+        <a href="https://www.acm.org/publications/policies/research-involving-human-participants-and-subjects">Policy on Research Involving Human Participants and Subjects</a>.
+      </p>
+      <p class="mb-0">
+        Participants will be invited to develop a community article on challenges and reflections in data-intensive software
+        engineering, targeting <em>IEEE Software</em> or a similar venue. Attendance is open to all registered FSE attendees; an
+        accepted paper is not required. Students and practitioners are especially encouraged to attend.
+      </p>
+    </div>
+  </section>
+
+  <!-- Format -->
+  <section class="container mt-5" id="format">
+    <h2 class="section-title">Workshop Program</h2>
+    <p class="text-center text-muted">Tentative structure. The detailed program will be posted after notification.</p>
+
+    <div class="card shadow-sm mb-4">
+      <div class="card-header bg-primary text-white">
+        <h3 class="h5 fw-bold mb-0">Morning Session I</h3>
+      </div>
+      <div class="card-body">
+        <h4 class="h6 fw-bold text-primary">Keynote</h4>
+        <p class="mb-0">An invited keynote on practical challenges, followed by discussion. Speaker to be announced.</p>
+      </div>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+      <div class="card-header bg-primary text-white">
+        <h3 class="h5 fw-bold mb-0">Morning Session II</h3>
+      </div>
+      <div class="card-body">
+        <h4 class="h6 fw-bold text-primary">Paper Presentations and Demonstrations</h4>
+        <p class="mb-0">Contributed presentations and demonstrations, followed by synthesis and selection of breakout themes.</p>
+      </div>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+      <div class="card-header bg-primary text-white">
+        <h3 class="h5 fw-bold mb-0">Afternoon Session I</h3>
+      </div>
+      <div class="card-body">
+        <h4 class="h6 fw-bold text-primary">Breakout Sessions</h4>
+        <p class="mb-0">Facilitated breakout groups on the themes below. Themes and group sizes will adapt to participant interests.</p>
+      </div>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+      <div class="card-header bg-primary text-white">
+        <h3 class="h5 fw-bold mb-0">Afternoon Session II</h3>
+      </div>
+      <div class="card-body">
+        <h4 class="h6 fw-bold text-primary">Group Reports, Round Table, and Collective Writing</h4>
+        <p class="mb-0">Each group reports open challenges, evaluation needs, possible collaborators, and next steps. Outputs include a
+        research agenda, candidate benchmarks and datasets, and a community-article outline with volunteer leads.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breakout Themes -->
+  <section class="container mt-5" id="working-groups">
+    <h2 class="section-title">Breakout Themes</h2>
+
+    <div class="row mt-4">
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-header bg-primary text-white">
+            <h3 class="h6 fw-bold mb-0">Benchmarks and Oracles</h3>
+          </div>
+          <div class="card-body">
+            <p class="mb-0">Realistic benchmarks, bug corpora, and test oracles for data-intensive systems and agent telemetry.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-header bg-primary text-white">
+            <h3 class="h6 fw-bold mb-0">Monitoring, Debugging, and Testing</h3>
+          </div>
+          <div class="card-body">
+            <p class="mb-0">Reproducing failures, isolating root causes, and tracing failures across data pipelines and agent workflows.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-header bg-primary text-white">
+            <h3 class="h6 fw-bold mb-0">AI Agents and Data Pipelines</h3>
+          </div>
+          <div class="card-body">
+            <p class="mb-0">Agents that test and diagnose data-intensive software, and the pipelines and telemetry that make agents observable and reliable.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Organizers -->
+  <section class="container mt-5" id="organizers">
+    <h2 class="section-title">Organizers</h2>
+
+    <div class="row justify-content-center mt-4">
+      <div class="col-md-3 speaker-card">
+        <img src="img/shang.jpg" alt="Prof. Weiyi Shang" class="profile-img mb-3">
+        <h5>Prof. Weiyi Shang</h5>
+        <p>University of Waterloo</p>
+        <p><a href="mailto:wshang@uwaterloo.ca">wshang@uwaterloo.ca</a></p>
+      </div>
+
+      <div class="col-md-3 speaker-card">
+        <img src="img/chen.jpg" alt="Prof. Tse-Hsun (Peter) Chen" class="profile-img mb-3">
+        <h5>Prof. Tse-Hsun (Peter) Chen</h5>
+        <p>Concordia University</p>
+        <p><a href="mailto:peterc@encs.concordia.ca">peterc@encs.concordia.ca</a></p>
+      </div>
+
+      <div class="col-md-3 speaker-card">
+        <img src="img/gulzar.jpg" alt="Prof. Muhammad Ali Gulzar" class="profile-img mb-3">
+        <h5>Prof. Muhammad Ali Gulzar</h5>
+        <p>Virginia Tech</p>
+        <p><a href="mailto:gulzar@cs.vt.edu">gulzar@cs.vt.edu</a></p>
+      </div>
+
+      <div class="col-md-3 speaker-card">
+        <img src="img/he.jpg" alt="Prof. Pinjia He" class="profile-img mb-3">
+        <h5>Prof. Pinjia He</h5>
+        <p>The Chinese University of Hong Kong, Shenzhen</p>
+        <p><a href="mailto:hepinjia@cuhk.edu.cn">hepinjia@cuhk.edu.cn</a></p>
+      </div>
+
+      <div class="col-md-3 speaker-card">
+        <img src="img/huo.jpeg" alt="Prof. Yintong Huo" class="profile-img mb-3">
+        <h5>Prof. Yintong Huo</h5>
+        <p>Singapore Management University</p>
+        <p><a href="mailto:ythuo@smu.edu.sg">ythuo@smu.edu.sg</a></p>
+      </div>
+
+      <div class="col-md-3 speaker-card">
+        <img src="img/kim.jpg" alt="Prof. Miryung Kim" class="profile-img mb-3">
+        <h5>Prof. Miryung Kim</h5>
+        <p>UCLA</p>
+        <p><a href="mailto:miryung@cs.ucla.edu">miryung@cs.ucla.edu</a></p>
+      </div>
+
+      <div class="col-md-3 speaker-card">
+        <img src="img/rigger.jpg" alt="Prof. Manuel Rigger" class="profile-img mb-3">
+        <h5>Prof. Manuel Rigger</h5>
+        <p>National University of Singapore</p>
+        <p><a href="mailto:rigger@nus.edu.sg">rigger@nus.edu.sg</a></p>
+      </div>
+
+      <div class="col-md-3 speaker-card">
+        <div class="profile-initials mb-3" role="img" aria-label="Dr. Mukul Prasad">MP</div>
+        <h5>Dr. Mukul Prasad</h5>
+        <p>Amazon Web Services</p>
+        <p><a href="mailto:mukulrp@amazon.com">mukulrp@amazon.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PC -->
+  <section class="container mt-5" id="pc">
+    <h2 class="section-title">Program Committee</h2>
+    <div class="card shadow-sm">
+      <div class="card-header bg-primary text-white">
+        <h3 class="h5 fw-bold mb-0">Program Committee</h3>
+      </div>
+      <div class="card-body p-4">
+        <p class="mb-0">To be announced.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Previous edition -->
+  <section class="container mt-5" id="previous">
+    <h2 class="section-title">DISE 2026</h2>
+    <div class="card shadow-sm">
+      <div class="card-header bg-primary text-white">
+        <h3 class="h5 fw-bold mb-0">First Edition &middot; FSE 2026, Montreal &middot; July 5, 2026</h3>
+      </div>
+      <div class="card-body p-4">
+        <div class="row text-center mb-3">
+          <div class="col-6 col-md-3 mb-3"><div class="stat">32</div><div class="text-muted">Registered participants</div></div>
+          <div class="col-6 col-md-3 mb-3"><div class="stat">2</div><div class="text-muted">Keynotes</div></div>
+          <div class="col-6 col-md-3 mb-3"><div class="stat">6</div><div class="text-muted">Paper presentations</div></div>
+          <div class="col-6 col-md-3 mb-3"><div class="stat">1</div><div class="text-muted">Poster</div></div>
+        </div>
+        <p class="mb-0">
+          Keynotes by Dongmei Zhang (Microsoft Research Asia) and Chao Peng (ByteDance), a panel, breakout discussions, and
+          collective writing toward a community article.
+          <a href="https://seed-vt.github.io/dise/">DISE 2026 website and program</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p class="mb-1">&copy; 2027 DISE Workshop. All Rights Reserved.</p>
+      <p class="mb-0 text-muted">Contact: <a href="mailto:wshang@uwaterloo.ca">Weiyi Shang</a></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
